@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Translation Bot",
+  "description": "A full-stack Telegram Bot Control Center that automatically translates incoming messages and professionally expands outgoing messages using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
